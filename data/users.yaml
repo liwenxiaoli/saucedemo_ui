@@ -1,0 +1,33 @@
+# 登录用例数据
+# 所有用户密码统一为 secret_sauce
+valid_user:
+  username: standard_user
+  password: secret_sauce
+
+login_cases:
+  - case: 标准用户登录成功
+    username: standard_user
+    password: secret_sauce
+    expect_success: true
+
+  - case: 被锁定用户登录失败
+    username: locked_out_user
+    password: secret_sauce
+    expect_success: false
+    error: "Sorry, this user has been locked out"
+
+  - case: 密码错误登录失败
+    username: standard_user
+    password: wrong_password
+    expect_success: false
+    error: "do not match any user"
+
+# 下单流程用到的商品（值为商品 id，页面按钮 id 是 add-to-cart-<id>）
+products:
+  - sauce-labs-backpack
+  - sauce-labs-bike-light
+
+checkout_info:
+  first_name: 张
+  last_name: 三
+  postal_code: "100000"
