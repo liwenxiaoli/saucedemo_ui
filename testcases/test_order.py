@@ -24,7 +24,6 @@ class TestOrder:
 
         with allure.step("断言：购物车角标显示 2"):
             assert products_page.cart_count() == len(PRODUCTS)
-
         with allure.step("进入购物车"):
             cart = products_page.go_cart()
 
