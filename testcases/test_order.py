@@ -23,13 +23,13 @@ class TestOrder:
                 products_page.add_to_cart(pid)
 
         with allure.step("断言：购物车角标显示 2"):
-            assert products_page.cart_count() == 2
+            assert products_page.cart_count() == len(PRODUCTS)
 
         with allure.step("进入购物车"):
             cart = products_page.go_cart()
 
         with allure.step("断言：购物车里有 2 件商品"):
-            assert cart.item_count() == 2
+            assert cart.item_count() == len(PRODUCTS)
             assert "Sauce Labs Backpack" in cart.item_names()
 
         with allure.step("填写收货信息并进入确认页"):

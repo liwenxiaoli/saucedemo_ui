@@ -8,4 +8,6 @@ browser: chrome
 headless: true
 
 # 全局显式等待超时（秒）。所有 WebDriverWait 都用它，杜绝 sleep
-timeout: 10
+# 这个站点在国内访问偶尔很慢（实测登录页有时要 20 多秒才出输入框），
+# 所以给足 25 秒。环境慢就改这里，不要去改代码里的等待。
+timeout: 25

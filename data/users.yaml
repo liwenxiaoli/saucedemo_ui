@@ -26,7 +26,7 @@ login_cases:
 products:
   - sauce-labs-backpack
   - sauce-labs-bike-light
-
+  - sauce-labs-bolt-t-shirt
 checkout_info:
   first_name: 张
   last_name: 三
