@@ -22,6 +22,15 @@ login_cases:
     expect_success: false
     error: "do not match any user"
 
+  - case: 用户名为空登录失败
+    username: ""
+    password: secret_sauce
+    expect_success: false
+    error: "Username is required"
+
+
+
+
 # 下单流程用到的商品（值为商品 id，页面按钮 id 是 add-to-cart-<id>）
 products:
   - sauce-labs-backpack
@@ -31,3 +40,4 @@ checkout_info:
   first_name: 张
   last_name: 三
   postal_code: "100000"
+
