@@ -2,3 +2,4 @@ selenium>=4.6
 pytest>=7.0
 PyYAML>=6.0
 allure-pytest>=2.13
+pytest-rerunfailures>=14.0   # CI 用：公网站点 + 浏览器天然 flaky，失败重试只治环境抖动
